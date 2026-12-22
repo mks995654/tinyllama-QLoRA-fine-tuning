@@ -2,7 +2,7 @@
 
 **Fine-tuning a small language model to generate relevant tags for English quotes.**
 
-**Tech Stack:** Python · PyTorch · Hugging Face Transformers · PEFT · TRL · bitsandbytes · Google Colab
+**Tech Stack:** Python · PyTorch · Hugging Face Transformers · PEFT · TRL · bitsandbytes · LoRA
 
 ## Overview
 
