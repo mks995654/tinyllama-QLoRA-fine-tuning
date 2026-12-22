@@ -1,0 +1,12 @@
+# TinyLlama QLoRA Fine-Tuning Dependencies
+# Install a CUDA-compatible PyTorch build separately.
+# Observed PyTorch version: 2.11.0+cu130
+
+transformers==5.24.1
+trl==1.14.1
+peft==0.22.0
+
+datasets
+accelerate
+bitsandbytes
+pandas
