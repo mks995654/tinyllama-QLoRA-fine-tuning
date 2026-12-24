@@ -1,0 +1,1783 @@
+﻿Case,Quote,Expected Tags,Original Model Prediction,Fine-Tuned Model Prediction
+1,"“If you have enough book space, I don't want to talk to you.”","books, shelves","1. Bookshelf
+2. Bookcase
+3. Library
+4. Reading nook
+5. Book club
+6. Book club meeting
+7. Book club discussion
+8. Book club discussion topic
+9. Book club discussion","books, humor"
+2,"“When everything goes to hell, the people who stand by you without flinching -- they are your family. ”",family,"1. Family
+2. Standing by you
+3. Without flinching
+4. Family
+5. Standing by you
+6. Without flinching
+7. Family
+8. Standing by you
+9. Without","family, friends, love"
+3,"“So be sure when you step, Step with care and great tact. And remember that life's A Great Balancing Act. And will you succeed? Yes! You will, indeed! (98 and Â¾ percent guaranteed) Kid, you'll move mountains.”","humor, inspirational, success","1. ""So be sure when you step, Step with care and great tact. And remember that life's A Great Balancing Act. And will you succeed? Yes! You will, indeed! (98 and ¾ percent guaranteed)",inspirational
+4,"“The opposite of love is not hate, it's indifference. The opposite of art is not ugliness, it's indifference. The opposite of faith is not heresy, it's indifference. And the opposite of life is not death, it's indifference.”","activism, apathy, hate, indifference, inspirational, love, opposite, philosophy","1. Love
+2. Indifference
+3. Art
+4. Faith
+5. Life
+6. Death
+7. Indifference
+8. Love
+9. Indifference
+10. Art
+11. Faith","art, faith, indifference, life, love, ugliness"
+5,“Music expresses that which cannot be said and on which it is impossible to be silent.”,music,"1. Music
+2. Expresses
+3. Cannot
+4. Cannot be
+5. Silence
+6. Cannot be
+7. Cannot be silent
+8. Silence
+9. Cannot be
+10. Cannot be silent",music
+6,"“Do you wish me a good morning, or mean that it is a good morning whether I want it or not; or that you feel good this morning; or that it is a morning to be good on?”","humor, semantics, suspicion","Tags: morning, good morning, feeling good, morning to be good, good morning, morning, feeling, good, morning, morning, morning, morning, morning, morning, morning, morning, morning, morning, morning, morning, morning,",morning
+7,"“All parents damage their children. It cannot be helped. Youth, like pristine glass, absorbs the prints of its handlers. Some parents smudge, others crack, a few shatter childhoods completely into jagged little pieces, beyond repair.”","family, inspirational, life, parents","1. Damaged
+2. Absorbs
+3. Handlers
+4. Pristine glass
+5. Absorbs
+6. Shatter
+7. Childhood
+8. Jagged little pieces
+9. Rep",parenting
+8,“Most books on witchcraft will tell you that witches work naked. This is because most books on witchcraft were written by men.”,"humor, men, witchcraft, witches, women","Here are some relevant tags for the quote:
+
+1. Witchcraft
+2. Naked
+3. Books
+4. Men
+5. Men's books
+6. Books on witchcraft
+7. Witches","books, humor, witchcraft"
+9,“I never travel without my diary. One should always have something sensational to read in the train.”,"drama, humor, plays","1. Travel
+2. Sensational
+3. Diary
+4. Train
+5. One
+
+Tags: travel, diary, train, sensational, sensational diary, diary in the train, one",travel
+10,"“If I had my life to live over again, I would have made a rule to read some poetry and listen to some music at least once every week.”","arts, life, music, poetry","1. Poetry and music lover
+2. Poetry and music enthusiast
+3. Poetry and music connoisseur
+4. Poetry and music aficionado
+5. Poetry and music connoisseur
+6.","music, poetry"
+11,"“One day I will find the right words, and they will be simple.”","dharma, simplicity, writing","1. Simple
+2. Easy to understand
+3. Concisely worded
+4. Clear and concise
+5. Straightforward
+6. Simple and straightforward
+7. Simple and easy to understand
+8. Simple and",words
+12,“He can run faster than Severus Snape confronted with shampoo.”,"humor, shampoo","Here are some relevant tags for the quote:
+
+1. Sports
+2. Running
+3. Confrontation
+4. Shampoo
+5. He
+6. Snape
+7. Confronted
+8.","humor, sarcastic"
+13,"“I thought I'd lie on the floor and writhe in pain for a while,"" he grunted, ""It relaxes me.""""It does? Oh - you're being sarcastic. That's a good sign probably.”","funny, humor","Tags: ""sarcastic"", ""pain"", ""relaxation"", ""grunting"", ""gratitude""","humor, pain, sarcasm"
+14,"“Will looked horrified. ""What kind of monster could possibly hate chocolate?”","chocolate, monsters","1. Horrified
+2. Monster
+3. Chocolate
+4. Hate
+5. Kind
+6. Likely
+7. Happened
+8. Likely
+9. Kind
+10","chocolate, humor, monsters"
+15,"“Jace shook his blond head in exasperation. ""You had to make a crazy jail friend, didn't you? You couldn't just count ceiling tiles or tame a pet mouse like normal prisoners do?”","humor, jace","Tags: ""crazy jail friend"", ""ceiling tiles"", ""pet mouse"", ""normal prisoners""
+
+These tags suggest that the quote is about a person who has made a particularly unusual or unconventional friend in prison","humor, jace-wayland, prison"
+16,"“Nobody has ever measured, not even poets, how much the heart can hold.”",love,"1. Heart
+2. Hold
+3. Poets
+4. Measuring
+5. Nobody
+6. Can
+7. Quantity
+8. Can't
+9. Measuring
+10. Poets","heart, love"
+17,"“But who prays for Satan? Who, in eighteen centuries, has had the common humanity to pray for the one sinner that needed it most?”",humor-satan,"1. ""But who prays for Satan? Who, in eighteen centuries, has had the common humanity to pray for the one sinner that needed it most?""
+2. ""Who, in eighteen centuries, has had the",satan
+18,“Poetry is what happens when nothing else can.”,poetry,"1. Poetry
+2. Nothing else can
+3. Can
+4. Poetry
+5. Poetry
+6. Poetry
+7. Poetry
+8. Poetry
+9. Poetry
+10. Poetry",poetry
+19,"“Every one of us is, in the cosmic perspective, precious. If a human disagrees with you, let him live. In a hundred billion galaxies, you will not find another.”","humanity, individuality, love, mercy","Here are some relevant tags for the quote:
+
+1. Cosmic perspective
+2. Preciousness
+3. Human disagreement
+4. Galaxies
+5. Human
+6. Let him live
+7. In a","cosmic-perspective, human-life, life, precious"
+20,“I'm on Aslan's side even if there isn't any Aslan to lead it. I'm going to live as like a Narnian as I can even if there isn't any Narnia.”,"hell, love, safe","1. Aslan's side
+2. Narnian
+3. Living as a Narnian
+4. Living as like a Narnian
+5. Living as like a Narnian despite not having a Narnian to","aslan, narnia"
+21,"“I like the night. Without the dark, we'd never see the stars.”","bella-swan, dreams, edward, hope, night, stars","1. Night
+2. Stars
+3. Without
+4. Dark
+5. Stars
+6. Without
+7. Stars
+8. Without
+9. Stars
+10. Without
+11. Stars
+12. Without","night, stars"
+22,“A brave man acknowledges the strength of others.”,"bravery, recognition, strength","1. Brave
+2. Strength
+3. Other
+4. Acknowledging
+5. Man
+6. Able
+7. Men
+8. Strong
+9. Others
+10. Brave","bravery, courage, strength"
+23,"“Vanity and pride are different things, though the words are often used synonymously. A person may be proud without being vain. Pride relates more to our opinion of ourselves, vanity to what we would have others think of us.”","prejudice, pride, vanity","1. Vanity and pride are different things, but they share a common root.
+2. A person may be proud without being vain.
+3. Pride relates more to our opinion of ourselves, while vanity refers to what we","humility, pride, vanity"
+24,"“We all die. The goal isn't to live forever, the goal is to create something that will.”",reality,"1. Life
+2. Creation
+3. Goal
+4. Forever
+5. Living
+6. Death
+7. Something
+8. Something that will
+9. Will
+10. Goal
+11.","death, life"
+25,“It is better to be hated for what you are than to be loved for what you are not.”,"life, love","1. Unique
+2. Innovative
+3. Different
+4. Unconventional
+5. Outspoken
+6. Authentic
+7. Independent
+8. Unwavering
+9. Strong-","being-yourself, being-yourself-quotes, being-yourself-with-attitude, being-yourself-with-attitude-quotes, being-yourself-with-attitude-quotes-"
+26,“We are all born mad. Some remain so.”,"rena-silverman, samuel-beckett","Here are some relevant tags for the quote:
+
+1. Insightful
+2. Thought-provoking
+3. Inspiring
+4. Perspective-shifting
+5. Reflective
+6. Insightful",madness
+27,"“Listen to them, the children of the night. What music they make!”",dracula,"1. Night
+2. Music
+3. Children
+4. Night
+5. Music
+6. Night
+7. Music
+8. Children
+9. Night
+10. Music
+11. Night
+12. Music","music, night"
+28,“Don't let the muggles get you down.”,"encouragement, muggles, wit","1. Muggles
+2. Muggle-borns
+3. Muggle-borns and wizards
+4. Muggle-borns and wizards who are also muggles
+5. M","humor, muggles, wizarding-world"
+29,“It's so much darker when a light goes out than it would have been if it had never shone.”,"absence, loss","Tags: dark, light, shine, darkness, lighting, darkness, shadows, light, darkness, shadows, shine, darkness, shadows, shadows, shadows, shadows, shadows, shadows, sh","darkness, light"
+30,"“Today a reader, tomorrow a leader.”","read, reader, reading","1. Leader
+2. Reader
+3. Tomorrow
+4. Today
+5. Leader
+6. A reader
+7. A leader
+8. A reader
+9. A reader
+10. A reader","leadership, reading"
+31,"“The best way to not feel hopeless is to get up and do something. Donâ€™t wait for good things to happen to you. If you go out and make some good things happen, you will fill the world with hope, you will fill yourself with hope.”","determination, helping-others, hope, initiative, just-do-it, proactivity, service, volunteerism, work","1. Hope
+2. Positive attitude
+3. Optimism
+4. Belief in oneself and one's abilities
+5. Inspiration
+6. Confidence
+7. Gratitude
+8. Pos",hope
+32,"“I don't mind making jokes, but I don't want to look like one.”","appearance, jokes, marilyn-monroe","1. Humorous
+2. Funny
+3. Satirical
+4. Ironic
+5. Parody
+6. Comedic
+7. Sardonic
+8. Satirical
+9. Ironic
+10",humor
+33,“Man only likes to count his troubles; he doesn't calculate his happiness.”,"happiness, man, trouble","1. Happiness
+2. Joy
+3. Contentment
+4. Gratitude
+5. Peace
+6. Fulfillment
+7. Contentment
+8. Contentment
+9. Contentment
+10. Content","happiness, man, man-kind, man-suffering, man-wisdom, man-wisdom-life, man-wisdom-life-and-leisure, man-wisdom-"
+34,"“When the snows fall and the white winds blow, the lone wolf dies but the pack survives.”","friendship, loneliness","1. Pack
+2. Lone Wolf
+3. White Wind
+4. Snows
+5. Snowfall
+6. White
+7. White Wind
+8. Lone Wolf
+9. Pack
+10. Snowfall",wolf
+35,“I love deadlines. I love the whooshing noise they make as they go by.”,"deadlines, humor, humour, work, writing","1. Deadlines
+2. Whooshing noise
+3. Love
+4. Quote
+5. Whooshing noise
+6. Deadlines
+7. Love
+8. Quote
+9. Whooshing noise
+1","deadlines, humor, inspirational, life"
+36,"“Accept yourself, love yourself, and keep moving forward. If you want to fly, you have to give up what weighs you down.”","accept-yourself, inspiration, inspirational, inspirational-attitude, inspirational-life, inspirational-quotes, inspire, inspiring, keep-moving-forward, letting-go, life, life-and-living, life-lessons, life-quotes, living, love-yourself, optimism, optimistic, positive, positive-affirmation, positive-life, positive-thinking","1. Self-acceptance
+2. Self-love
+3. Moving forward
+4. Weight-lessness
+5. Fly
+
+These tags can be used to categorize the quote and make it more accessible to",inspirational
+37,"“Basically, I have two speeds.... Hostile or smart-aleck. Your choice.”",humor,"1. Hostile
+2. Smart-aleck
+
+These tags would be appropriate for a humorous and sarcastic tone, such as a satirical news article or a social media post.","humor, sarcastic"
+38,"“One day, in retrospect, the years of struggle will strike you as the most beautiful.”",inspirational-quotes,"1. Struggle
+2. Beautiful
+3. Retrospect
+4. Years
+5. Strike
+6. Years of struggle
+7. Beautiful
+8. Retrospect
+9. Years of struggle
+10.",life
+39,“Only a true best friend can protect you from your immortal enemies.”,"friendship, humor, romance","1. True Best Friend
+2. Protecting You
+3. Immortal Enemies
+4. True Friend
+5. Best Friend
+6. Protecting You
+7. True Enemies
+8. Best Friend","friendship, immortality, protection"
+40,“It is better to fail in originality than to succeed in imitation.”,success,"1. Unique
+2. Innovative
+3. Original
+4. Creative
+5. Different
+6. Unconventional
+7. Out of the box
+8. Unique and different
+9. Unique and","imitation, originality, success"
+41,"“And still, after all this time,The sun never says to the earth,""You owe Me.""Look what happens withA love like that,It lights the Whole Sky.”","faith, inspiration","1. Love
+2. Light
+3. Whole Sky
+4. Owe
+5. Light the Whole Sky
+6. Love like that
+7. Lights the Whole Sky
+8. Look what happens
+9.",love
+42,“My Best Friend is a person who will give me a book I have not read.”,books,"1. Book Recommendations
+2. Bookish Friends
+3. Book Club
+4. Bookish Conversations
+5. Bookish Adventures
+6. Bookish Pursuits
+7. Bookish Friends","books, friendship"
+43,"“What happened down in the dungeons between you and Professor Quirrell is a complete secret, so, naturally the whole school knows.”",dumbledore,"1. Secret
+2. Know
+3. Complete
+4. School
+5. Knowledge
+6. Degree
+7. Secretive
+8. Knowledgeable
+9. Secrets
+10. Knowledge
+1","humor, quirrell"
+44,"“Laugh, even when you feel too sick or too worn out or tired. Smile, even when you're trying not to cry and the tears are blurring your vision. Sing, even when people stare at you and tell you your voice is crappy. Trust, even when your heart begs you not to. Twirl, even when your mind makes no sense of what you see. Frolick, even when you are made fun of. Kiss, even when others are watching. Sleep, even when you're afraid of what the dreams might bring. Run, even when it feels like you can't run any more.And, always, remember, even when the memories pinch your heart. Because the pain of all your experience is what makes you the person you are now. And without your experience---you are an empty page, a blank notebook, a missing lyric. What makes you brave is your willingness to live through your terrible life and hold your head up high the next day. So don't live life in fear. Because you are stronger now, after all the crap has happened, than you ever were back before it started.”","afraid, brave, cry, frolick, heart, kiss, laugh, life, live, remember, run, sing, sleep, smile, trust, twirl","1. Laughter
+2. Smiling
+3. Singing
+4. Trusting
+5. Twirling
+6. Frolicking
+7. Kissing
+8. Sleeping
+9. Running
+1",life
+45,“Men are afraid that women will laugh at them. Women are afraid that men will kill them.”,"apocryphal, feminism","1. Safety
+2. Respect
+3. Compassion
+4. Empathy
+5. Non-violence
+6. Equality
+7. Justice
+8. Love
+9. Compassion
+1","humor, men, women"
+46,"“If my life is going to mean anything, I have to live it myself.”","inspirational, life, meaning","1. I've lived it
+2. I've lived it for myself
+3. I've lived it for me
+4. I've lived it for me and I'm proud
+5. I've lived it",inspirational
+47,“A girl should be two things: who and what she wants.”,"be-yourself, empowerment, girls, identity, individuality, self-determination, women","Tags: girl, wants, girlhood, self-expression, independence, feminism, empowerment, self-discovery, self-love, self-confidence, self-care, self-actualization, self-actual","girl-power, inspirational, life, self-determination, women"
+48,"“If, then, I were asked for the most important advice I could give, that which I considered to be the most useful to the men of our century, I should simply say: in the name of God, stop a moment, cease your work, look around you.”","advice-for-writers, awareness, life","1. In the name of God, stop a moment, pause, and reflect on the world around you.
+2. Consider the impact of your actions on others and the environment.
+3. Take a step back and consider the bigger picture.","advice, god, work"
+49,“The only person you are destined to become is the person you decide to be.”,"destiny, self-determination","1. Self-Discovery
+2. Self-Awareness
+3. Self-Love
+4. Self-Confidence
+5. Self-Acceptance
+6. Self-Empowerment
+7. Self-Im","becoming, destiny, destiny-of-life, destiny-of-you, destiny-of-you-and-me, destiny-of-you-and-me-in-life, destiny-of"
+50,"“A purpose of human life, no matter who is controlling it, is to love whoever is around to be loved.”","life, love","1. Love
+2. Whoever
+3. Around
+4. To be loved
+5. Whoever
+6. Around
+7. To love
+8. Whoever
+9. Around
+10. To love",love
+51,"“As a woman I have no country. As a woman I want no country. As a woman, my country is the whole world.”",women,"1. ""As a woman I have no country. As a woman I want no country. As a woman, my country is the whole world.""
+2. ""As a woman, my country is the whole world.""
+3. ""As","inspirational, women"
+52,"“A learning experience is one of those things that says, 'You know that thing you just did? Don't do that.”",life,"1. Learning
+2. Experience
+3. Knowing
+4. Doing
+5. Not doing
+6. Learning from experience
+7. Learning from doing
+8. Learning from not doing
+9. Learning from experience and doing",learning
+53,"“Don't part with your illusions. When they are gone you may still exist, but you have ceased to live.”","illusions, life","1. Living
+2. Exist
+3. Still
+4. Still exist
+5. Still live
+6. Still exist
+7. Still live
+8. Still exist
+9. Still live
+10. Still exist
+1","illusions, life, living, philosophy, truth"
+54,“Adults are just obsolete children and the hell with them.”,"adulthood, childhood","1. Adults
+2. Obsolete
+3. Children
+4. Hells
+5. Adults
+6. Obsolete
+7. Children
+8. Hells
+9. Adults
+10","adults, children, humor, obsolete"
+55,“As if you were on fire from within.The moon lives in the lining of your skin.”,"beauty, inner-beauty, love, passion","1. Burning
+2. Lining
+3. Skin
+4. Moon
+5. Lining of skin
+6. Burning from within
+7. Skin from the moon
+8. Lining of skin from the moon",inspirational
+56,“If you don't stand for something you will fall for anything.”,"belief, integrity, misattributed-to-malcolm-x, misattributed-to-rosa-parks","1. Respect
+2. Integrity
+3. Honesty
+4. Compassion
+5. Empathy
+6. Kindness
+7. Humility
+8. Self-Awareness
+9. Curiosity",inspirational
+57,"“She is too fond of books, and it has turned her brain.”",books,"Tags: book-lover, bookworm, bookish, book-enthusiast, book-collector, book-addict, book-loving, book-fancier, book-devotee, book-ph","books, humor, reading"
+58,"“When I was your age, television was called books.”","book, fantasy, humour","Here are some relevant tags for the quote:
+
+1. Television
+2. Books
+3. Age
+4. Age of television
+5. Age of books
+6. Age of media
+7. Age of media consumption
+8.","books, television"
+59,"“DON'T THINK OF IT AS DYING, said Death. JUST THINK OF IT AS LEAVING EARLY TO AVOID THE RUSH.”","death, humor","1. Leaving Early to Avoid the Rush
+2. Don't Think of It as Dying
+3. Jumping Out of a Window and Falling to Your Death
+4. Saying Goodbye to a Loved","death, dying"
+60,“It's no good pretending that any relationship has a future if your record collections disagree violently or if your favorite films wouldn't even speak to each other if they met at a party.”,"films, music, relationships","Tags: relationships, record collections, film collections, parties, disagreements, conversations, parties, parties, parties, parties, parties, parties, parties, parties, parties, parties, parties, parties, parties, parties, parties, parties",relationships
+61,"“Have you tried talking to her?"" ""No. We've been punching her in the face repeatedly. What? You don't think that will work?”",humor-sarcasm,"Tags:
+- argumentative
+- confrontational
+- combative
+- confrontational
+- argumentative
+- argumentative
+- argumentative
+- argumentative
+- argumentative
+- argumentative
+- argumentative
+- argumentative","humor, punching, talking"
+62,"“The moment you doubt whether you can fly, you cease for ever to be able to do it.”","barrie, belief, fantasy, flying, imagination, kensington-gardens, london, magic, neverland, park, peter-pan, scotland, self-confidence","1. Fly
+2. Never cease for ever to be able to do it
+3. The moment you doubt whether you can fly
+4. Cease for ever to be able to do it
+5. The moment you doubt whether you","doubt, flying, inspirational, life, optimism, positive, positive-affirmation, positive-life, positive-thinking, self-belief, self-confidence, self-doubt, self-este"
+63,“Only those who will risk going too far can possibly find out how far one can go.”,poetry,"1. Risk
+2. Going too far
+3. Can possibly find out how far one can go
+4. Risking
+5. Going too far
+6. Can possibly find out how far one can go
+7",inspirational
+64,“Do you hate people?â€�â€œI don't hate them...I just feel better when they're not around.”,"humour, misanthropy, paraphrased","1. Hate
+2. Feel
+3. Better
+4. Not
+5. Around
+6. People
+7. Around
+8. Better
+9. Not
+10. Around
+11. People","humor, life"
+65,“Make it a rule never to give a child a book you would not read yourself.”,"books, children","1. Bookworms
+2. Book-loving
+3. Book-enthusiasts
+4. Book-reading
+5. Book-reading family
+6. Book-loving family
+7. Book-loving","books, children, reading"
+66,"“I wish it need not have happened in my time,"" said Frodo.""So do I,"" said Gandalf, ""and so do all who live to see such times. But that is not for them to decide. All we have to decide is what to do with the time that is given us.”","adventuring, death, time","1. ""I wish it need not have happened in my time,"" said Frodo.
+2. ""So do I,"" said Gandalf.
+3. ""But that is not for them to decide. All we have to decide is what","frodo, gandalf, time"
+67,"“When the first baby laughed for the first time, its laugh broke into a thousand pieces, and they all went skipping about, and that was the beginning of fairies.”",happiness,"1. Fairy
+2. Fairy
+3. Fairy
+4. Fairy
+5. Fairy
+6. Fairy
+7. Fairy
+8. Fairy
+9. Fairy
+10. Fairy","fairies, humor"
+68,"“When we least expect it, life sets us a challenge to test our courage and willingness to change; at such a moment, there is no point in pretending that nothing has happened or in saying that we are not yet ready. The challenge will not wait. Life does not look back. A week is more than enough time for us to decide whether or not to accept our destiny.”","challenges, change, courage, life","1. ""When we least expect it, life sets us a challenge to test our courage and willingness to change; at such a moment, there is no point in pretending that nothing has happened or in saying that we are not yet ready.","challenge, courage, destiny, life, test"
+69,“You care so much you feel as though you will bleed to death with the pain of it.”,"grief, harry-potter, hurt, pain","1. Care
+2. Pain
+3. Bleed
+4. Death
+5. Pain of it
+6. Care
+7. Pain
+8. Bleed
+9. Death
+10. Pain of it",love
+70,“A concept is a brick. It can be used to build a courthouse of reason. Or it can be thrown through the window.”,"anarchy, freedom, inspirational, lateral-thinking, philosophy, rationalism","Tags:
+- Concept
+- Brick
+- Courthouse of reason
+- Throw through window
+- Reason
+- Building","concept, courthouse, reason, brick, courthouse, courthouse-of-reason, courthouse-of-reason-concept, courthouse-of-reason-concepts, courthouse-"
+71,“Not all those who wander are lost.”,"bilbo, journey, lost, quest, travel, wander","1. Wanderlust
+2. Adventure
+3. Exploration
+4. Travel
+5. Discovery
+6. Exploration
+7. Journey
+8. Adventure
+9. Exploration",inspirational
+72,"“Only once in your life, I truly believe, you find someone who can completely turn your world around. You tell them things that youâ€™ve never shared with another soul and they absorb everything you say and actually want to hear more. You share hopes for the future, dreams that will never come true, goals that were never achieved and the many disappointments life has thrown at you. When something wonderful happens, you canâ€™t wait to tell them about it, knowing they will share in your excitement. They are not embarrassed to cry with you when you are hurting or laugh with you when you make a fool of yourself. Never do they hurt your feelings or make you feel like you are not good enough, but rather they build you up and show you the things about yourself that make you special and even beautiful. There is never any pressure, jealousy or competition but only a quiet calmness when they are around. You can be yourself and not worry about what they will think of you because they love you for who you are. The things that seem insignificant to most people such as a note, song or walk become invaluable treasures kept safe in your heart to cherish forever. Memories of your childhood come back and are so clear and vivid itâ€™s like being young again. Colours seem brighter and more brilliant. Laughter seems part of daily life where before it was infrequent or didnâ€™t exist at all. A phone call or two during the day helps to get you through a long dayâ€™s work and always brings a smile to your face. In their presence, thereâ€™s no need for continuous conversation, but you find youâ€™re quite content in just having them nearby. Things that never interested you before become fascinating because you know they are important to this person who is so special to you. You think of this person on every occasion and in everything you do. Simple things bring them to mind like a pale blue sky, gentle wind or even a storm cloud on the horizon. You open your heart knowing that thereâ€™s a chance it may be broken one day and in opening your heart, you experience a love and joy that you never dreamed possible. You find that being vulnerable is the only way to allow your heart to feel true pleasure thatâ€™s so real it scares you. You find strength in knowing you have a true friend and possibly a soul mate who will remain loyal to the end. Life seems completely different, exciting and worthwhile. Your only hope and security is in knowing that they are a part of your life.”",love,"Here are the relevant tags for the quote:
+
+- love
+- vulnerability
+- strength
+- soulmate
+- life
+- hope
+- security
+- joy
+- friendship
+- love
+- vulnerability
+- strength",love
+73,“The most important thing is to enjoy your lifeâ€”to be happyâ€”it's all that matters.”,"happiness, life","1. Happiness
+2. Joy
+3. Contentment
+4. Peace
+5. Gratitude
+6. Self-acceptance
+7. Positivity
+8. Optimism
+9. Love
+10.","happiness, life"
+74,"“Painting is poetry that is seen rather than felt, and poetry is painting that is felt rather than seen.”","art, poetry","1. Poetry
+2. Painting
+3. Feeling
+4. Seen
+5. Sensed
+6. Poetry
+7. Painting
+8. Feeling
+9. Seen
+10.","art, painting, poetry"
+75,"“So we shall let the reader answer this question for himself: who is the happier man, he who has braved the storm of life and lived or he who has stayed securely on shore and merely existed?”","gonzo, happiness, risk","Here are some relevant tags for the quote:
+
+1. Quote
+2. Thought
+3. Person
+4. Life
+5. Existence
+6. Staying
+7. Existing
+8. Happiness",life
+76,“Anyone who thinks sitting in church can make you a Christian must also think that sitting in a garage can make you a car.”,"humor, religion","Here are some relevant tags for the quote:
+
+1. Church
+2. Christianity
+3. Garage
+4. Car
+5. Sitting
+6. Making
+7. Believing
+8. Religion
+9.","christianity, humor, religion"
+77,"“The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.”","chemistry, relationships","1. Chemical Reaction
+2. Personalities
+3. Transformation
+4. Contact
+5. Reaction
+6. Personalities
+7. Chemical Substances
+8. Transformation
+9. Chemical Reaction","chemistry, chemistry-in-action, chemistry-in-the-real-world, chemistry-in-the-real-world-inspirational, chemistry-inspirational, chemistry-insp"
+78,"“The creatures outside looked from pig to man, and from man to pig, and from pig to man again; but already it was impossible to say which was which.”","animal-farm, animals, man, satirical","Tags: animal, creatures, impossible, man, pig, people, pigs, tag, tagging, tagging animals, tagging creatures, tagging pigs, tagging people, tagging pigs, tagging people","humor, nature, philosophy"
+79,"“Now that she had nothing to lose, she was free.”",freedom,"Tags: ""free"", ""nothing to lose"", ""now that she had nothing to lose""","freedom, life, love, passion, self-determination, self-reliance, self-will, will"
+80,"“One day you will kiss a man you can't breathe without, and find that breath is of little consequence.”","kiss, love","1. Breath
+2. Inhale
+3. Exhale
+4. Breath
+5. Inhale
+6. Exhale
+7. Breath
+8. Inhale
+9. Exhale",love
+81,"“Expose yourself to your deepest fear; after that, fear has no power, and the fear of freedom shrinks and vanishes. You are free.”","bravery, fear, freedom","1. Freedom
+2. Fear
+3. Exposure
+4. Deepest fear
+5. Shrinking fear
+6. Vanishing fear
+7. Freedom shrinks and vanishes
+8. Exposure","freedom, fear, freedom, inspirational, inspirational-quotes, inspirational-life, inspirational-quotes, inspirational-sayings, inspirational-life-quotes, inspirational-writing, life, life-"
+82,"“If you want to forget something or someone, never hate it, or never hate him/her. Everything and everyone that you hate is engraved upon your heart; if you want to let go of something, if you want to forget, you cannot hate.”","forgetting, hate, inspirational, inspirational-attitude, inspirational-life, inspirational-quotes, letting-go, life, life-and-living, living, strength","1. Love
+2. Hate
+3. Love
+4. Hate
+5. Love
+6. Hate
+7. Love
+8. Hate
+9. Love
+10. Hate
+11. Love","hate, love"
+83,“Reading is one form of escape. Running for your life is another.”,humor-reading,"1. Escape
+2. Running for your life
+3. Reading
+4. Running for your life
+5. Reading
+6. Running for your life
+7. Reading
+8. Running for your life
+9. Reading
+1","escape, reading, running"
+84,“Time is an illusion. Lunchtime doubly so.”,"humor, philosophy, science-fiction","1. Lunchtime
+2. Time is an illusion
+3. Doubly so
+4. Time is an illusion
+5. Lunchtime doubly so
+6. Time is an illusion
+7. Doub",time
+85,“Books are no more threatened by Kindle than stairs by elevators.”,"books, e-readers, kindle, reading","Here are some relevant tags for the quote:
+
+1. Books
+2. Kindle
+3. Stairs
+4. Elevators
+5. Threatened
+6. No
+7. No more
+8. Th","books, kindle, reading"
+86,"“Books are the plane, and the train, and the road. They are the destination, and the journey. They are home.”","books, journey, reading, travel","1. Home
+2. Journey
+3. Destination
+4. Plane
+5. Train
+6. Road
+7. Books
+8. Flight
+9. Airplane
+10. Train
+11.","books, home, journey, life, travel"
+87,"“At some point, you just pull off the Band-Aid, and it hurts, but then it's over and you're relieved.”",looking-for-alaska,"1. Relief
+2. Over
+3. Relieved
+4. Pull off the Band-Aid
+5. Over and relieved
+6. At some point
+7. Pull off the Band-Aid
+8","healing, pain, relief"
+88,“War is peace. Freedom is slavery. Ignorance is strength.”,"freedom, ignorance, inspirational, war","1. Peace
+2. Freedom
+3. Ignorance
+4. Strength
+5. Peace
+6. Freedom
+7. Ignorance
+8. Strength
+9. Peace
+10. Freedom",war
+89,“For every minute you are angry you lose sixty seconds of happiness.”,happiness,"1. Anger
+2. Anger
+3. Anger
+4. Anger
+5. Anger
+6. Anger
+7. Anger
+8. Anger
+9. Anger
+10. Anger","anger, happiness, sadness"
+90,“Remember to always be yourself. Unless you suck.”,individuality,"1. Authenticity
+2. Unique perspective
+3. Unconventional approach
+4. Unique value proposition
+5. Unique perspective on the industry
+6. Unique perspective on the market
+7. Unique perspective","humor, self-esteem"
+91,"“Weâ€™re all a little weird. And life is a little weird. And when we find someone whose weirdness is compatible with ours, we join up with them and fall into mutually satisfying weirdnessâ€”and call it loveâ€”true love.”","love, weirdness","1. Weirdly Beautiful
+2. Weirdly Inspiring
+3. Weirdly Ingenious
+4. Weirdly Innovative
+5. Weirdly Inspired
+6. Weirdly Insp",love
+92,"“If music be the food of love, play on,Give me excess of it; that surfeiting,The appetite may sicken, and so die.”","music, romance, unrequited-love","1. Food of Love
+2. Play on
+3. Surfeiting
+4. Appetite
+5. Sickening
+6. Appetite may die
+7. Excess of it
+8. Surfeiting and",music
+93,"“This is what we call love. When you are loved, you can do anything in creation. When you are loved, there's no need at all to understand what's happening, because everything happens within you.”",love,"Tags: love, creativity, self-awareness, understanding, inner strength, self-discovery
+
+These tags suggest that the quote emphasizes the importance of love and acceptance in creating a sense of self-awaren",love
+94,"“If you can make a woman laugh, you can make her do anything.”","girls, love","1. Humor
+2. Comfort
+3. Empathy
+4. Encouragement
+5. Inspiration
+6. Humility
+7. Respect
+8. Kindness
+9. Humility
+1","humor, women"
+95,“I cannot teach anybody anything. I can only make them think”,"knowledge, philosophy","Here are some relevant tags for the quote:
+
+1. Thoughts
+2. Thinking
+3. Thinking skills
+4. Thinking abilities
+5. Thinking ability
+6. Thinking ability to teach
+7",teaching
+96,“Words can be like X-rays if you use them properly -- theyâ€™ll go through anything. You read and youâ€™re pierced.”,"reading, words, writing","1. Piercing
+2. X-rays
+3. Properly
+4. Use
+5. Words
+6. Useful
+7. Properly used
+8. Usefulness
+9. Usefulness",words
+97,"“If Peeta and I were both to die, or they thought we were....My fingers fumble with the pouch on my belt, freeing it. Peeta sees it and his hand clamps on my wrist. ""No, I won't let you."" ""Trust me,"" I whisper. He holds my gaze for a long moment then lets go. I loosen the top of the pouch and pour a few spoonfuls of berries into his palm. Then I fill my own. ""On the count of three?"" Peeta leans down and kisses me once, very gently. ""The count of three,"" he says. We stand, our backs pressed together, our empty hands locked tight. ""Hold them out. I want everyone to see,"" he says. I spread out my fingers, and the dark berries glisten in the sun. I give Peeta's hand one last squeeze as a signal, as a good-bye, and we begin counting. ""One."" Maybe I'm wrong. ""Two."" Maybe they don't care if we both die. ""Three!"" It's too late to change my mind. I lift my hand to my mouth taking one last look at the world. The berries have just passed my lips when the trumpets begin to blare. The frantic voice of Claudius Templesmith shouts above them. ""Stop! Stop! Ladies and gentlemen, I am pleased to present the victors of the 74th Hunger Games, Katniss Everdeen and Peeta Mellark! I give you - the tributes of District 12!”",hunger-games,"1. ""One""
+2. ""Two""
+3. ""Three""
+
+These tags convey the idea of a countdown, a moment of tension, and a final decision. The ""One"" tag emphasizes the count","peeta, peeta-mellark, the-hunger-games"
+98,"“What are all these?"" Clary asked.""Vials of holy water, blessed knives, steel and silver blades,"" Jace said, piling the weapons on the floor beside him, ""electrum wire - not much use at the moment but it's always good to have spares - silver bullets, charms of protetion, crucifixes, stars of David-""""Jesus,"" said Clary""I doubt he'd fit.""""Jace."" Clary was appalled.”","clary-fray, humor, irony, jace-wayland, jesus","1. ""What are all these?""
+2. ""Vials of holy water, blessed knives, steel and silver blades,"" Jace said, piling the weapons on the floor beside him, ""electrum wire - not","clary-fray, jace-wayland, jace-wayland-clary-fray"
+99,“Any fool can be happy. It takes a man with real heart to make beauty out of the stuff that makes us weep.”,"art, inspirational, love, redemption, sadness","1. Happiness
+2. Real heart
+3. Beauty
+4. Weeping
+5. Stuff that makes us weep
+6. Real men
+7. Fools
+8. Beauty
+9. Weeping","happiness, inspirational, life, love, philosophy, poetry, sadness, sadness-and-life, sadness-in-life, sadness-in-life-and-death, sadness-in-life"
+100,“I realize only one person will be damaged beyond repair if Peeta dies. Me.”,"katniss, peeta","1. ""I realize only one person will be damaged beyond repair if Peeta dies. Me.""
+2. ""I realize only one person will be damaged beyond repair if Peeta dies. Me.""
+3. ""I realize only","peeta, suicide"
+101,"“The statistics on sanity are that one out of every four people is suffering from a mental illness. Look at your 3 best friends. If they're ok, then it's you.”","humor, insanity","1. ""The statistics on sanity are that one out of every four people is suffering from a mental illness. Look at your 3 best friends. If they're ok, then it's you.""
+
+Tags: mental health","mental-health, sanity"
+102,“Some infinities are bigger than other infinities.”,"infinity, john-green, life, tfios, the-fault-in-our-stars","Here are some relevant tags for the quote:
+
+1. Infinity
+2. Bigger
+3. Other infinities
+4. Infinities
+5. Infinity
+6. Infinities
+7. Infin","infinity, infinity-numbers, infinity-space, infinity-time, infinity-universe"
+103,"“I spent my life folded between the pages of books.In the absence of human relationships I formed bonds with paper characters. I lived love and loss through stories threaded in history; I experienced adolescence by association. My world is one interwoven web of words, stringing limb to limb, bone to sinew, thoughts and images all together. I am a being comprised of letters, a character created by sentences, a figment of imagination formed through fiction.”","books, power-of-words, reading","1. Literature
+2. Imagination
+3. Creativity
+4. Fiction
+5. Imagination
+6. Literature
+7. Creativity
+8. Fiction
+9. Imagination
+10","books, fiction, imagination, literature, reading, writing"
+104,"“When a man gives his opinion, he's a man. When a woman gives her opinion, she's a bitch.”","clichÃ©s, double-standards, empowerment, feminism, gender, hypocrisy, misogyny, opinions, speaking-out, stereotypes, women","1. Feminist
+2. Femininity
+3. Feminism
+4. Women's rights
+5. Women's empowerment
+6. Female empowerment
+7. Female agency
+8","bitch, humor, opinion, women"
+105,“I don't like people who have never fallen or stumbled. Their virtue is lifeless and it isn't of much value. Life hasn't revealed its beauty to them. ”,life,"1. Inspiring
+2. Motivational
+3. Encouraging
+4. Innovative
+5. Influential
+6. Innovative
+7. Innovative
+8. Inspirational","life, virtue"
+106,"“I love sleep. My life has the tendency to fall apart when I'm awake, you know?”",sleep,"1. Sleep
+2. Fall apart
+3. Awake
+4. Tendency
+5. Life
+6. Fall
+7. Apart
+8. Awake
+9. Tendency
+10. Life
+11","life, sleep"
+107,"“You're still trying to protect me. Real or not real,"" he whispers.""Real,"" I answer. ""Because that's what you and I do, protect each other.”","hunger-games, katniss, peeta","Tags: ""protect"", ""real"", ""you"", ""protecting"", ""younger"", ""older"", ""protective"", ""relationship"", ""protective"", ""protecting"", ""protecting"",","protection, romance"
+108,"“The loneliest moment in someoneâ€™s life is when they are watching their whole world fall apart, and all they can do is stare blankly.”",loneliness,"1. Loneliness
+2. Watching
+3. Falling
+4. A world
+5. Lonely
+6. Blankly
+7. Watching
+8. Staring
+9. Loneliness
+1","depression, life, sadness"
+109,"“Itâ€™s probably not just by chance that Iâ€™m alone. It would be very hard for a man to live with me, unless heâ€™s terribly strong. And if heâ€™s stronger than I, Iâ€™m the one who canâ€™t live with him. â€¦ Iâ€™m neither smart nor stupid, but I donâ€™t think Iâ€™m a run-of-the-mill person. Iâ€™ve been in business without being a businesswoman, Iâ€™ve loved without being a woman made only for love. The two men Iâ€™ve loved, I think, will remember me, on earth or in heaven, because men always remember a woman who caused them concern and uneasiness. Iâ€™ve done my best, in regard to people and to life, without precepts, but with a taste for justice.”","autonomy, bachelorhood, empowerment, freedom, independence, individuality, love, marriage, matrimony, men, self-determination, self-sufficiency, singles, strength, women","1. Stronger than me
+2. Not smart nor stupid
+3. Love without being a woman
+4. Men will remember me
+5. Men will remember me on earth or in heaven
+6. Men always remember a woman who","love, men, women"
+110,"“I hope you're pleased with yourselves. We could all have been killed - or worse, expelled. Now if you don't mind, I'm going to bed.”","humor, school","Tags: humor, satire, irony, absurdity, sarcasm, wit, wit and wisdom, witty, witty humor, witty banter, witty bantering, witty ban","humor, misattributed-to-john-lennon, misattributed-to-lennon, misattributed-to-sarah-grimes, misattributed-to-sarah-gr"
+111,“You don't remember what happened. What you remember becomes what happened.”,"an-abundance-of-katherines, joh-green, nerdfighters","1. Memorize
+2. Memorize
+3. Memorize
+4. Memorize
+5. Memorize
+6. Memorize
+7. Memorize
+8. Memorize
+9.","memory, trauma"
+112,"“If you know someone whoâ€™s depressed, please resolve never to ask them why. Depression isnâ€™t a straightforward response to a bad situation; depression just is, like the weather.Try to understand the blackness, lethargy, hopelessness, and loneliness theyâ€™re going through. Be there for them when they come through the other side. Itâ€™s hard to be a friend to someone whoâ€™s depressed, but it is one of the kindest, noblest, and best things you will ever do.”","advice, depression, friendship, life, self-help","1. Compassion
+2. Empathy
+3. Understanding
+4. Respect
+5. Comfort
+6. Encouragement
+7. Support
+8. Non-judgmental
+9. Non-","depression, friends, friendship, inspirational"
+113,“A word after a word after a word is power.”,"reading, writing","Here are some relevant tags for the quote:
+
+1. Words
+2. Power
+3. After
+4. Word
+5. Afterword
+6. Words after words
+7. Words after words after words
+8","power, words"
+114,"“The purpose of life is not to be happy. It is to be useful, to be honorable, to be compassionate, to have it make some difference that you have lived and lived well.”","helping-others, make-a-difference, purpose, purpose-of-life","Tags: life, purpose, useful, honorable, compassion, difference, lived, well, livedwell, purposeful, meaningful, impactful, impact, difference, impact, difference, impact, difference, impact, difference, impact",life
+115,“Sarcasm is the last refuge of the imaginatively bankrupt.”,"clary, jace, sarcasm","1. Irony
+2. Humor
+3. Satire
+4. Ironic
+5. Ironical
+6. Ironical
+7. Ironical
+8. Ironical
+9. Ironical
+10. Ironical","humor, sarcasm"
+116,“Fear of a name increases fear of the thing itself.”,fear,"Here are some relevant tags for the quote:
+
+1. Fear of a name
+2. Fear of the thing itself
+3. Fear of the unknown
+4. Fear of the unknown entity
+5. Fear of","fear, fear-of-the-thing, fear-of-the-name, fear-of-truth, fear-of-truths, fear-of-truths-and-fear, fear-of"
+117,“Isn't it enough to see that a garden is beautiful without having to believe that there are fairies at the bottom of it too?”,"atheism, religion, skeptic","Here are some relevant tags for the quote:
+
+1. Gardening
+2. Beauty
+3. Fairy
+4. Fairies
+5. Garden
+6. Believe
+7. See
+8. Beautiful
+9","fairies, garden"
+118,“Eating and reading are two pleasures that combine admirably.”,eating-reading,"1. Food and Wine
+2. Cooking and Writing
+3. Literature and Food
+4. Reading and Cooking
+5. Eating and Writing
+6. Cooking and Reading
+7. Eating and Reading
+8","books, food, reading"
+119,"“There must be something in books, something we canâ€™t imagine, to make a woman stay in a burning house; there must be something there. You donâ€™t stay for nothing.”","books, censorship","1. ""There must be something in books, something we can't imagine, to make a woman stay in a burning house; there must be something there. You don't stay for nothing.""
+
+2. ""There must be something","books, fire, imagination, literature, reading"
+120,"“The unhappiest people in this world, are those who care the most about what other people think.”","freedom, inspirational, inspirational-attitude, inspirational-quotes, life-and-living, society, unhappiness, unhappy-life","1. Self-care
+2. Positive self-talk
+3. Gratitude
+4. Mindfulness
+5. Self-compassion
+6. Self-love
+7. Self-acceptance
+8","happiness, life, people, self-esteem, self-worth, thought"
+121,"“You can't live your life for other people. You've got to do what's right for you, even if it hurts some people you love.”","inspirational, the-notebook","1. Self-care
+2. Self-love
+3. Self-compassion
+4. Self-respect
+5. Self-worth
+6. Self-acceptance
+7. Self-care
+8. Self",inspirational
+122,“Don't take life too seriously. Punch it in the face when it needs a good hit. Laugh at it.”,life,"1. Humorous
+2. Funny
+3. Satirical
+4. Ironic
+5. Parody
+6. Comedic
+7. Playful
+8. Witty
+9. Sardonic
+10","humor, life"
+123,"“If you remember me, then I don't care if everyone else forgets.”","inspirational, love","1. If you remember me, then I don't care if everyone else forgets.
+2. If you remember me, then I don't care if everyone else forgets.
+3. If you remember me, then I don",memory
+124,“That it will never come again is what makes life so sweet.”,life,"Here are some relevant tags for the quote:
+
+1. Sweet
+2. Life
+3. Sweetness
+4. Reality
+5. Never
+6. Coming
+7. Sweetness
+8. Sweet",life
+125,"“Every book, every volume you see here, has a soul. The soul of the person who wrote it and of those who read it and lived and dreamed with it. Every time a book changes hands, every time someone runs his eyes down its pages, its spirit grows and strengthens.”","inspirational, soul, spiritual-growth","1. ""Every book, every volume you see here, has a soul. The soul of the person who wrote it and of those who read it and lived and dreamed with it. Every time a book changes hands, every time someone runs his","books, soul"
+126,"“I believe in everything until it's disproved. So I believe in fairies, the myths, dragons. It all exists, even if it's in your mind. Who's to say that dreams and nightmares aren't as real as the here and now?”","beatles, dragons, dreamers, dreaming, dreams, fairies, faith, mythology, nightmares, reality, truth","1. Dreams and nightmares
+2. Myths and legends
+3. Existentialism
+4. Fantasy
+5. Belief in the supernatural
+6. The power of imagination
+7. The existence","fairies, myths, nightmares, real, real-world, reality, realistic, realistic-fiction, realistic-humor, realistic-life, realistic-world, reality, realistic-writing"
+127,“Chance is perhaps the pseudonym of God when he does not want to sign.”,misattributed-to-einstein,"1. Chance
+2. Chance
+3. Chance
+4. Chance
+5. Chance
+6. Chance
+7. Chance
+8. Chance
+9. Chance
+10. Chance","chance, god, sign"
+128,"“Trust your heart if the seas catch fire, live by love though the stars walk backward.”","decisions, love, stars, taking-chances","1. Love
+2. Heart
+3. Trust
+4. Stars
+5. Seas
+6. Fire
+7. Walking backward
+8. Live by love
+9. Heart if the seas catch fire
+10","love, trust"
+129,"“I fell in love with her when we were together, then fell deeper in love with her in the years we were apart.”","love, separation","1. Love
+2. Awe
+3. Inspiration
+4. Passion
+5. Joy
+6. Gratitude
+7. Hope
+8. Faith
+9. Trust
+10. Resilience",love
+130,“Let us be grateful to the people who make us happy; they are the charming gardeners who make our souls blossom.”,"gratitude, happiness","1. Happy Gardeners
+2. Blossom
+3. Charming Gardeners
+4. Grateful
+5. People Who Make Us Happy
+6. Happy Gardeners
+7. Blossom
+8. Charming Gardeners","happiness, inspirational"
+131,"“Clary, Despite everything, I can't bear the thought of this ring being lost forever, any more then I can bear the thought of leaving you forever. And though I have no choice about the one, at least I can choose about the other. I'm leaving you our family ring because you have as much right to it as I do.I'm writing this watching the sun come up. You're asleep, dreams moving behind your restless eyelids. I wish I knew what you were thinking. I wish I could slip into your head and see the world the way you do. I wish I could see myself the way you do. But maybe I dont want to see that. Maybe it would make me feel even more than I already do that I'm perpetuating some kind of Great Lie on you, and I couldn't stand that. I belong to you. You could do anything you wanted with me and I would let you. You could ask anything of me and I'd break myself trying to make you happy. My heart tells me this is the best and greatest feeling I have ever had. But my mind knows the difference between wanting what you can't have and wanting what you shouldn't want. And I shouldn't want you.All night I've watched you sleeping, watched the moonlight come and go, casting its shadows across your face in black and white. I've never seen anything more beautiful. I think of the life we could have had if things were different, a life where this night is not a singular event, separate from everything else that's real, but every night. But things aren't different, and I can't look at you without feeling like I've tricked you into loving me.The truth no one is willing to say out loud is that no one has a shot against Valentine but me. I can get close to him like no one else can. I can pretend I want to join him and he'll believe me, up until that last moment where I end it all, one way or another. I have something of Sebastian's; I can track him to where my father's hiding, and that's what I'm going to do. So I lied to you last night. I said I just wanted one night with you. But I want every night with you. And that's why I have to slip out of your window now, like a coward. Because if I had to tell you this to your face, I couldn't make myself go. I don't blame you if you hate me, I wish you would. As long as I can still dream, I will dream of you. _Jace”","cassandra-clare, city-of-fallen-angels, city-of-glass, clary-fray, herondale, jace-lightwood, letter, morgenstern, mortal-instruments, wayland","1. ""Clary, Despite everything, I can't bear the thought of this ring being lost forever, any more than I can bear the thought of leaving you forever. And though I have no choice about the one, at least I can","clary-fray, jace-wayland, jace-wayland-clary-fray, jace-wayland-clary-fray, jace-wayland-clary-fray, jace"
+132,"“What's this?"" he demanded, looking from Clary to his companions, as if they might know what she was doing there.""It's a girl,"" Jace said,recovering his composure. ""Surely you've seen girls before, Alec. Your sister Isabelle is one.”","humor, jace, love, mortal-instruments","Tags: ""girl"", ""sister"", ""isabelle"", ""alec""
+
+Explanation: The quote ""What's this?"" and the name ""Alec"" are used to create a list of related tags","clary-fray, jace-wayland, jace-wayland-clary-fray, jace-wayland-isabelle, jace-wayland-sisters, jace-wayland-"
+133,"“Let me tell you this: if you meet a loner, no matter what they tell you, it's not because they enjoy solitude. It's because they have tried to blend into the world before, and people continue to disappoint them.”","disappointment, loneliness, loner, solitude","1. Loner
+2. No matter what they tell you
+3. Loner
+4. No matter what they tell you
+5. Loner
+6. No matter what they tell you
+7. Loner",inspirational
+134,"“The most important kind of freedom is to be what you really are. You trade in your reality for a role. You trade in your sense for an act. You give up your ability to feel, and in exchange, put on a mask. There can't be any large-scale revolution until there's a personal revolution, on an individual level. It's got to happen inside first.”","freedom, individuality, inspirational, mask, personality, revolution, truth","1. Personal Revolution
+2. Individual Level
+3. Revolution on an Individual Level
+4. Large-scale Revolution
+5. Realization of Reality
+6. Reality Trade-Off
+7. Act-Role Trade","freedom, individuality, personal-revolution, self-expression, self-reliance, self-respect, self-truth"
+135,"“Those who can make you believe absurdities, can make you commit atrocities.”","absurdities, atheism, atrocities, barbarity, injustice, religion, skepticism","1. Absurdities
+2. Atrocities
+3. Absurd
+4. Atrocities
+5. Absurdities
+6. Atrocities
+7. Absurdities
+8. Atrocities","absolutism, atrocities, belief, absurdity, atrocities, beliefs, faith, faith-based, faith-in-god, faith-in-gods, faith-in-gods-word,"
+136,"“The beginning of love is the will to let those we love be perfectly themselves, the resolution not to twist them to fit our own image. If in loving them we do not love what they are, but only their potential likeness to ourselves, then we do not love them: we only love the reflection of ourselves we find in them”","friendship, love, self-discovery, trust, truth","1. Love is the willingness to let go of our own expectations and desires, and instead focus on the potential in the other person.
+2. The resolution to not twist the other person to fit our own image.
+3",love
+137,"“For me, I am driven by two main philosophies: know more today about the world than I knew yesterday and lessen the suffering of others. You'd be surprised how far that gets you.”","compassion, inspiration, inspirational, knowledge, learning, philosophy, science, values","1. Know more today about the world than I knew yesterday and lessen the suffering of others.
+
+2. You'd be surprised how far that gets you.
+
+3. For me, I am driven by these two main philosoph","philosophy, suffering"
+138,"“Each friend represents a world in us, a world possibly not born until they arrive, and it is only by this meeting that a new world is born.”",friendship,"1. Friendship
+2. World
+3. New world
+4. Born
+5. Meet
+6. New world
+7. Born
+8. Possible
+9. Not born
+10. Born
+11. Me",friendship
+139,“What is that you express in your eyes? It seems to me more than all the print I have read in my life.”,poetry,"1. ""What is that you express in your eyes? It seems to me more than all the print I have read in my life.""
+2. ""What is that you express in your eyes? It seems to me more than all the print","books, reading"
+140,"“Have you ever noticed that anybody driving slower than you is an idiot, and anyone going faster than you is a maniac?”",humor,"Here are some relevant tags for the quote:
+
+1. Traffic
+2. Driving
+3. Idiots
+4. Maniacs
+5. Slower
+6. Faster
+7. Driving slower","humor, idiots, maniacs, speed"
+141,“Don't feel sorry for yourself. Only assholes do that.”,nagasawa,"1. Resilience
+2. Empathy
+3. Compassion
+4. Humility
+5. Optimism
+6. Respect
+7. Kindness
+8. Humor
+9. Curiosity","asshole, humor, sadness"
+142,"“Sometimes I wonder if there's something wrong with me. Perhaps I've spent too long in the company of my literary romantic heroes, and consequently my ideals and expectations are far too high.”",romance,"Tags: literary, romantic, ideals, expectations, company, company of literary heroes, high, far, too, too high, too high, too high, too high, too high, too high, too high, too high","books, literature, reading, romance"
+143,"“Well, nowIf little by little you stop loving meI shall stop loving youLittle by littleIf suddenly you forget meDo not look for meFor I shall already have forgotten youIf you think it long and mad the wind of banners that passes through my lifeAnd you decide to leave me at the shore of the heart where I have rootsRememberThat on that day, at that hour, I shall lift my armsAnd my roots will set off to seek another land”","forgetting, heartbreak, inspirational, living, love, moving-on","1. Little by little
+2. If you stop loving me
+3. If suddenly you forget me
+4. Do not look for me
+5. If you think it long and mad
+6. Wind of banners that passes","love, poetry"
+144,"“I have absolutely no pleasure in the stimulants in which I sometimes so madly indulge. It has not been in the pursuit of pleasure that I have periled life and reputation and reason. It has been the desperate attempt to escape from torturing memories, from a sense of insupportable loneliness and a dread of some strange impending doom.”","addiction, alchohol, drinking, drugs, loneliness, melancholy, pain","1. ""I have absolutely no pleasure in the stimulants in which I sometimes so madly indulge. It has not been in the pursuit of pleasure that I have periled life and reputation and reason. It has been the desperate","life, memories, pain, regret, sadness, solace, suffering"
+145,"“If conversation was the lyrics, laughter was the music, making time spent together a melody that could be replayed over and over without getting stale.”","love, nicholas-sparks, relationships, the-choice","1. Conversation: ""The best conversations are the ones where we can share our thoughts and feelings without any judgment or pressure to agree with each other.""
+2. Laughter: ""The most joyful moments in life are the","conversation, humor, laughter, music"
+146,"“Don't ever tell anybody anything. If you do, you start missing everybody.”","salinger, stories","1. Never reveal any secrets
+2. Keep your mouth shut
+3. Don't let anyone know your thoughts
+4. Don't share any information
+5. Keep your mouth shut
+6. Don't reveal","humor, misattributed-to-john-lennon, misattributed-to-ted-davis"
+147,"“I saw my life branching out before me like the green fig tree in the story. From the tip of every branch, like a fat purple fig, a wonderful future beckoned and winked. One fig was a husband and a happy home and children, and another fig was a famous poet and another fig was a brilliant professor, and another fig was Ee Gee, the amazing editor, and another fig was Europe and Africa and South America, and another fig was Constantin and Socrates and Attila and a pack of other lovers with queer names and offbeat professions, and another fig was an Olympic lady crew champion, and beyond and above these figs were many more figs I couldn't quite make out. I saw myself sitting in the crotch of this fig tree, starving to death, just because I couldn't make up my mind which of the figs I would choose. I wanted each and every one of them, but choosing one meant losing all the rest, and, as I sat there, unable to decide, the figs began to wrinkle and go black, and, one by one, they plopped to the ground at my feet.”",life-choices-fig-trees,"1. Fig Tree
+2. Fig Branch
+3. Fig Figures
+4. Fig Figures
+5. Fig Figures
+6. Fig Figures
+7. Fig Figures
+8. Fig Figures
+9. Fig Fig","figs, life"
+148,"“I am always saying ""Glad to've met you"" to somebody I'm not at all glad I met. If you want to stay alive, you have to say that stuff, though.”","friendship, insincerity, manners","Tags: friendship, communication, socializing, self-reflection, honesty, vulnerability, authenticity","humor, life"
+149,"“Itâ€™s no use going back to yesterday, because I was a different person then.”","alice, humor, inspirational, philosophy-of-life, psychological, yesterday","1. Past selves
+2. Present selves
+3. Future selves
+4. Self-reflection
+5. Self-improvement
+6. Self-awareness
+7. Self-acceptance
+8",inspirational
+150,“Never be afraid to trust an unknown future to a known God.”,"faith, future, god, trust","1. Trust
+2. Unknown future
+3. Known God
+4. A known future
+5. A trusted future
+6. A trusted future
+7. A trusted future
+8. A trusted future","god, trust"
+151,"“I know not all that may be coming, but be it what it will, I'll go to it laughing.”","adventure, laughter","1. Laughing
+2. Going to it laughing
+3. I'll go to it laughing
+4. Be it what it will
+5. I'll go to it laughing
+6. Laughing","humor, life"
+152,"“A woman has to live her life, or live to repent not having lived it.”","life, living, philosophy, women","1. Living
+2. Repent
+3. Not having lived
+4. Life
+5. Not living
+6. Repenting
+7. Not having lived
+8. Living
+9. Repenting
+10. Not",life
+153,“Let no man pull you so low as to hate him.”,"hatred, wisdom","1. Love
+2. Compassion
+3. Respect
+4. Kindness
+5. Empathy
+6. Generosity
+7. Humility
+8. Surrender
+9. Gratitude
+1","hate, love"
+154,"“Imagine yourself as a living house. God comes in to rebuild that house. At first, perhaps, you can understand what He is doing. He is getting the drains right and stopping the leaks in the roof and so on; you knew that those jobs needed doing and so you are not surprised. But presently He starts knocking the house about in a way that hurts abominably and does not seem to make any sense. What on earth is He up to? The explanation is that He is building quite a different house from the one you thought of - throwing out a new wing here, putting on an extra floor there, running up towers, making courtyards. You thought you were being made into a decent little cottage: but He is building a palace. He intends to come and live in it Himself.”",god-religion-house,"Tags: rebuilding, leaks, roof, drains, new wing, extra floor, tower, courtyard, palace, living house, God, rebuild, understand, hurts, abominably, new, different, building,","god, house, life, living, rebuild, rebuilding, rebuild-house, rebuild-house-god, rebuild-house-god-intends-to-come-live-in-it-himself, re"
+155,“The planet is fine. The people are fucked.”,"funny, humanity, humor","1. Environmental
+2. Climate Change
+3. Sustainability
+4. Eco-friendly
+5. Green
+6. Sustainable
+7. Environmentally conscious
+8. Sustainable living","climate-change, environment, politics"
+156,"“If you think you are too small to make a difference, try sleeping with a mosquito.”",inspirational,"1. Sleeping with a mosquito
+2. If you think you are too small to make a difference, try sleeping with a mosquito
+3. Sleeping with a mosquito
+4. If you think","humor, mosquito, sleep"
+157,“Keep your face always toward the sunshine - and shadows will fall behind you.”,"advice-for-daily-living, inspirational, positive-attitude","1. Sunshine
+2. Shadows
+3. Always facing forward
+4. Keeping a positive attitude
+5. Facing challenges with determination
+6. Embracing the light
+7. Embracing the sh",inspirational
+158,"“I was not a pet, not a doll, not an animal.I was a survivor, and I was strong.I would not be weak, or helpless again I would not, could not be broken. Tamed.”","a-court-of-mist-and-fury, acomaf, feyre","1. Tamed
+2. Not a pet, not a doll, not an animal
+3. Not a helpless or weak person
+4. Not broken
+5. Not tamed
+6. Not a pet, not a doll","animal, strength, survivor"
+159,"“That's why when major badasses greet each other in movies, they don't say anything, they just nod. The nod means, 'I' am a badass, and I recognize that you, too, are a badass,' but they don't say anything because they're Wolverine and Magneto and it would mess up their vibe to explain.”","city-of-bones, simon-lewis","Here are some relevant tags for the quote:
+
+1. Action-packed
+2. Badass
+3. Comic book characters
+4. Film
+5. Movie
+6. Movies
+7. Nod
+8.","badass, humor, movies, wolverine"
+160,“There must be those among whom we can sit down and weep and still be counted as warriors.”,inspirational,"1. Warriors
+2. Those among whom we can sit down and weep and still be counted as warriors
+3. Those among whom we can sit down and weep and still be counted as warriors
+4. Those among whom",warriors
+161,"“When things break, it's not the actual breaking that prevents them from getting back together again. It's because a little piece gets lost - the two remaining ends couldn't fit together even if they wanted to. The whole shape has changed.”","inspirational, life","Tags: broken, shape, two ends, little piece, can't fit together, whole shape changed","breakup, broken, broken-heart, broken-hearted, broken-up, broken-up-heart, broken-up-hearted, broken-up-love, broken-up-romance, broken-up-with"
+162,"“He's more myself than I am. Whatever our souls are made of, his and mine are the same.”",love,"1. Soulmate
+2. Soul
+3. Similar
+4. Shared
+5. Similarities
+6. Similarity
+7. Similar
+8. Similarity
+9. Similarity
+10. Similarity
+11.",love
+163,"“It may be unfair, but what happens in a few days, sometimes even a single day, can change the course of a whole lifetime...”","fair, life","1. A few days can change the course of a lifetime
+2. A single day can change the course of a whole lifetime
+3. It may be unfair, but what happens in a few days can change the course of a whole lifetime",life
+164,“Black holes are where God divided by zero.”,humor,"Here are some relevant tags for the quote:
+
+1. Black holes
+2. God
+3. Divide by zero
+4. Zero
+5. Quantum mechanics
+6. Quantum physics
+7. Cosmology","black-holes, humor, science"
+165,"“I say let the world go to hell, but I should always have my tea.”","hell, individualism, irony, selfishness, tea","1. Heartfelt
+2. Inspiring
+3. Motivational
+4. Encouraging
+5. Positive
+6. Inclusive
+7. Empowering
+8. Innovative
+9.","humor, tea"
+166,"“Why do people say ""grow some balls""? Balls are weak and sensitive. If you wanna be tough, grow a vagina. Those things can take a pounding.”","feminism, humor, misattributed-betty-white","1. ""Why do people say 'grow some balls'?""
+2. ""Balls are weak and sensitive.""
+3. ""If you want to be tough, grow a vagina.""
+4. ""Those things","humor, men, women"
+167,“Children begin by loving their parents; as they grow older they judge them; sometimes they forgive them.”,"children, parents","Tags: love, forgiveness, children, judging, parents
+
+Explanation: The quote ""Children begin by loving their parents; as they grow older they judge them; sometimes they forgive them"" suggests that children initially love and","children, forgiveness, love, parents"
+168,"“You said you were going for a walk!? What kind of walk takes six hours?""""A long one?”",mortal-instruments,"Tags: ""walk"", ""long"", ""six hours""",walk
+169,"“She read books as one would breathe air, to fill up and live.”","books, literature, reading, words","1. Books
+2. Literature
+3. Reading
+4. Literacy
+5. Literature as a means of living
+6. Reading as a way to live
+7. Literature as a source of inspiration
+8.","books, reading"
+170,“Who are you to judge the life I live?I know I'm not perfect-and I don't live to be-but before you start pointing fingers...make sure you hands are clean!”,"judge, life, live, perfection","1. Clean Hands
+2. Responsible
+3. Trustworthy
+4. Respectable
+5. Trustworthy
+6. Responsible
+7. Responsible
+8. Resp",inspirational
+171,"“Well, don't expect us to be too impressed. We just saw Finnick Odair in his underwear.”","boggs, finnick, funny, humour, hunger-games, katniss, mockingjay, odair, suzanne-collins, witty","Tags: humor, pop culture, humor, humorist, humorist humor, humorist humorist, humorist humorist humorist humorist humorist humorist humorist humorist humorist humorist humorist humorist humorist humorist humor","finnick-odair, humor, humor-and-humor, humor-in-books, humor-in-life, humor-in-romance, humor-in-the-world, humor-in-the-"
+172,“Education is the ability to listen to almost anything without losing your temper or your self-confidence.”,education,"1. Educated
+2. Adaptable
+3. Empathetic
+4. Open-minded
+5. Responsible
+6. Curious
+7. Adaptable
+8. Empathetic
+9","education, humor, self-confidence"
+173,"“What really knocks me out is a book that, when you're all done reading it, you wish the author that wrote it was a terrific friend of yours and you could call him up on the phone whenever you felt like it. That doesn't happen much, though.”","authors, books, literature, reading, writing","Tags: book, friend, phone, terrific, knocks, friend, author, call, feeling, book, reading, friend, friend, friend, friend, friend, friend, friend, friend, friend, friend, friend, friend","books, reading"
+174,"“You're a guardian angel now."" I was still too much in awe to wrap my mind around it, but at the same time I felt amazement, curiosity...happiness.""I'm your guardian angel,"" he said.""I get my very own guardian angel? What, exactly, is your job description?""""Guard your body."" His smile tipped higher. ""I take my job seriously, which means I'm going to need to get acquainted with the subject matter on a personal level.”","nora, patch","1. Guardian Angel
+2. Guarding Your Body
+3. Personal Level of Acquaintance
+4. Personal Level of Guardian Angel
+5. Guarding Your Body
+6. Guarding Your Body and Personal Level of Guardian Angel","angel, guardian, love"
+175,"“But I didn't understand then. That I could hurt somebody so badly she would never recover. That a person can, just by living, damage another human being beyond repair.”",depressing,"Tags: emotional, painful, traumatic, heartbreaking, devastating, heart-wrenching, heart-wobbling, heart-wrenching, heart-wrenching, heart-wrenching,","injustice, justice, love, pain, revenge"
+176,"“And in that moment, I swear we were infinite.”",infinity,"Here are some relevant tags for the quote:
+
+1. Infinite
+2. Swear
+3. Moment
+4. Finite
+5. In that
+6. Moment
+7. Swear
+8.","infinity, infinity-of-love, infinite-love, infinite-love-and-beyond, infinite-love-and-beyond-infinity, infinite-love-and-beyond-"
+177,“Let me give you a piece of advice. The handsome young fellow who's trying to rescue you from a hideous fate is never wrong. Not even if he says the sky is purple and made of hedgehogs.”,"tessa-gray, will","1. ""The handsome young fellow who's trying to rescue you from a hideous fate is never wrong. Not even if he says the sky is purple and made of hedgehogs.""
+
+2. ""Let me give","humor, misattributed-to-john-green, misattributed-to-tim-buckley, misattributed-to-tim-buckley-and-john-green, misattributed-to"
+178,"“The sunlight claps the earth, and the moonbeams kiss the sea: what are all these kissings worth, if thou kiss not me?”","kiss, love, nature","1. ""The sunlight claps the earth, and the moonbeams kiss the sea: what are all these kissings worth, if thou kiss not me?""
+2. ""The sunlight claps the earth, and the moonbe",love
+179,"“All women become like their mothers. That is their tragedy. No man does, and that is his.”",women-mothers,"Tags: mother, tragedy, man, woman, mothers, daughters, sons, tragedies, women, men, relationships, family, love, identity, identity crisis, self-discovery, self-reflection, self",women
+180,"“I am a cage, in search of a bird.”",franz-kafka,"1. Cage
+2. Bird
+3. Search
+4. In search of
+5. A cage for a bird
+6. A bird in a cage
+7. A cage for a bird
+8. A bird","bird, cage, freedom, freedom-of-expression, freedom-of-speech, freedom-to-speak, freedom-to-think, freedom-to-write, freedom-to-write-in-your-"
+181,“If we couldn't laugh we would all go insane.”,laughter,"1. Humor
+2. Comedy
+3. Satire
+4. Parody
+5. Sarcasm
+6. Irony
+7. Ironical
+8. Dark humor
+9. Black comedy
+10. Dark","humor, laughter"
+182,“There's nothing like deep breaths after laughing that hard. Nothing in the world like a sore stomach for the right reasons.”,happiness,"1. Deep breaths after laughing that hard
+2. Sore stomach for the right reasons
+3. Right reasons
+4. Nothing in the world like a sore stomach for the right reasons
+5. Nothing like","humor, laughter"
+183,"“As usual, there is a great woman behind every idiot.”","beatles, men, women","Here are some relevant tags for the quote:
+
+1. Feminist
+2. Female
+3. Women
+4. Women's Rights
+5. Women's Empowerment
+6. Feminism
+7.","humor, idiots, women"
+184,“Clothes make the man. Naked people have little or no influence on society.”,clothing,"1. Clothes
+2. Naked people
+3. Society
+4. Clothes
+5. Naked people
+6. Clothes
+7. Naked people
+8. Society
+9. Clothes","clothes, humor, society"
+185,"“We dream to give ourselves hope. To stop dreaming - well, thatâ€™s like saying you can never change your fate.”","dream, fate, hope","1. Hope
+2. Change
+3. Fate
+4. Dreaming
+5. Hopeful
+6. Changing
+7. Fate
+8. Dreaming
+9. Hopeful
+10. Changing
+1","dreams, hope"
+186,"“Without pain, how could we know joy?' This is an old argument in the field of thinking about suffering and its stupidity and lack of sophistication could be plumbed for centuries but suffice it to say that the existence of broccoli does not, in any way, affect the taste of chocolate.”","broccoli, chocolate, joy, pleasures, suffering","1. ""Without pain, how could we know joy?' This is an old argument in the field of thinking about suffering and its stupidity and lack of sophistication could be plumbed for centuries but suffice it to say that","joy, pain, suffering"
+187,"“The mark of the immature man is that he wants to die nobly for a cause, while the mark of the mature man is that he wants to live humbly for one.”","attributed, growing-up, wilhelm-stekel","1. Humility
+2. Respect for others
+3. Compassion
+4. Service to others
+5. Surrender to the greater good
+6. Humility in the face of adversity
+7. Humility in","humility, maturity, nobility"
+188,"“You are not your job, you're not how much money you have in the bank. You are not the car you drive. You're not the contents of your wallet. You are not your fucking khakis. You are all singing, all dancing crap of the world.”",identity,"Tags:
+- creative
+- self-expression
+- individuality
+- non-conformity
+- unconventional
+- unconventionality
+- non-conforming
+- non-conformity",life
+189,“There is no real ending. Itâ€™s just the place where you stop the story.”,"endings, happy-endings, writing","1. Ending
+2. Place
+3. Story
+4. Real
+5. Place where you stop the story
+6. Ending
+7. Place where you stop the story
+8. Story
+9. Real
+10","endings, life, real-life, real-life-quotes, real-life-stories, real-life-tragedies, real-life-tragedies, real-life-tragic-events,"
+190,"“Um...is that thing tame?"" Frank said.The horse whinnied angrily.""I don't think so,"" Percy guessed. ""He just said, 'I will trample you to death, silly Chinese Canadian baby man'.”","funny, silly-chinese-canadian-baby-man","Tags: animal, horse, horse-racing, horse-racing-quotes, horse-racing-sports, horse-racing-stories, horse-racing-vocabulary, horse-racing","humor, percy-jackson, the-baby-man"
+191,“I'm going to keep going until I succeed â€” or die. Don't think I don't know how this might end. I've known it for years.”,harry-potter,"Tags: determination, perseverance, resilience, persevere, never give up, never give in, never give up hope, never give up dreams, never give up, never give up hope, never give up,",inspirational
+192,"“When we are tired, we are attacked by ideas we conquered long ago.”","past, philosophy","1. Resilience
+2. Strength
+3. Courage
+4. Respect
+5. Empathy
+6. Optimism
+7. Humility
+8. Creativity
+9. Responsibility","attack, ideas, tired"
+193,"“Atheism turns out to be too simple. If the whole universe has no meaning, we should never have found out that it has no meaning...”","atheism, religion","1. Meaning
+2. Atheism
+3. The universe
+4. No meaning
+5. Never found out
+6. If
+7. The whole
+8. The universe
+9. No meaning
+10. A","atheism, meaning, philosophy, science"
+194,“Say 'provoking' again. Your mouth looks provocative when you do.”,"fallen-anger, humor, nephlim, romance","Tags: provocative, mouth, provocative, provocative, provocative, provocative, provocative, provocative, provocative, provocative, provocative, provocative, provocative, provocative, provocative, provocative, provoc","humor, misattributed-to-john-lennon, misattributed-to-michael-moore, misattributed-to-sarah-grimes, misattributed-to-sar"
+195,“The story so far:In the beginning the Universe was created.This has made a lot of people very angry and been widely regarded as a bad move.”,"humor, scifi","Tags: science, humor, satire, philosophy, controversy
+
+1. ""The Story So Far""
+2. ""The Universe Was Created""
+3. ""The Big Bang Theory""
+4. ""The Big Bang","humor, science"
+196,"“The fault, dear Brutus, is not in our stars, but in ourselves.”","self-determination, self-responsibility, timidity","1. Self-reflection
+2. Self-awareness
+3. Self-improvement
+4. Self-care
+5. Self-love
+6. Self-compassion
+7. Self-acceptance","misattributed-to-john-f-kennedy, misattributed-to-william-shakespeare"
+197,“To die will be an awfully big adventure.”,"adventure, love","Here are some relevant tags for the quote:
+
+1. Adventure
+2. Big
+3. Awfully
+4. Will
+5. Will be
+6. Will die
+7. Will die
+8. Will die
+9","death, life"
+198,"“If there's a single lesson that life teaches us, it's that wishing doesn't make it so.”","life-lessons, life-truths, reality-check, wishes","1. Hope
+2. Faith
+3. Belief
+4. Trust
+5. Optimism
+6. Patience
+7. Perseverance
+8. Determination
+9. Resilience
+10","life, wish"
+199,"“What you're supposed to do when you don't like a thing is change it. If you can't change it, change the way you think about it. Don't complain.”","1993, advice, complaining, inspirational","1. ""What you're supposed to do when you don't like a thing is change it. If you can't change it, change the way you think about it. Don't complain.""
+
+2. ""If","change, inspirational, life, motivational, optimism, positive, positive-affirmation, positive-life, positive-thinking, change-your-mind, inspirational-life, inspirational-thinking, life-and"
+200,“When you are courting a nice girl an hour seems like a second. When you sit on a red-hot cinder a second seems like an hour. That's relativity.”,humor,"1. Relativity
+2. Courting
+3. Nice
+4. Red-hot
+5. Cinder
+6. Relativity
+7. Courting
+8. Nice
+9. Red-hot
+10. Cinder",relativity
+201,“Ever has it been that love knows not its own depth until the hour of separation.”,"emotion, heartbreak, lost-love, love, parting","1. Love knows its own depth
+2. Love knows its own depth
+3. Love knows its own depth
+4. Love knows its own depth
+5. Love knows its own depth
+6. Love knows its own depth
+7.",love
+202,"“It was a mistake,"" you said. But the cruel thing was, it felt like the mistake was mine, for trusting you.”","betrayal, trust","Tags: ""mistake"", ""trust"", ""cruel"", ""thing"", ""feel"", ""like"", ""cruelity"", ""trusting"", ""cruelty"", ""thing"", ""feel"",",trust
+203,"“Above all, be the heroine of your life, not the victim.”","courage, empowerment, self-determination, women","1. Resilience
+2. Empowerment
+3. Self-love
+4. Courage
+5. Self-acceptance
+6. Self-compassion
+7. Self-care
+8. Self-worth",inspirational
+204,"“â€ŽLife is a shipwreck, but we must not forget to sing in the lifeboats.”",inspirational,"1. Life is a journey, but we must not forget to appreciate the journey.
+2. We must not forget to sing in the lifeboats.
+3. Life is a journey, but we must not forget to appreciate the journey",life
+205,"“The best thing for being sad,"" replied Merlin, beginning to puff and blow, ""is to learn something. That's the only thing that never fails. You may grow old and trembling in your anatomies, you may lie awake at night listening to the disorder of your veins, you may miss your only love, you may see the world about you devastated by evil lunatics, or know your honour trampled in the sewers of baser minds. There is only one thing for it then â€” to learn. Learn why the world wags and what wags it. That is the only thing which the mind can never exhaust, never alienate, never be tortured by, never fear or distrust, and never dream of regretting. Learning is the only thing for you. Look what a lot of things there are to learn.”","curiosity, depression, education, learning, teaching","1. Learning is the only thing for you
+2. The best thing for being sad is to learn something
+3. The only thing for you is learning
+4. The only thing for you is to learn
+5. Learning is the only",learning
+206,“Do your little bit of good where you are; it's those little bits of good put together that overwhelm the world.”,"goodness, incrementalism, kindness","1. Do your little bit of good where you are
+2. It's those little bits of good put together
+3. Overwhelm the world
+
+These tags would be appropriate for a quote about doing small acts of kindness","goodness, inspirational, life"
+207,"“Learn to value yourself, which means: fight for your happiness.”","fight, happiness, learn","1. Self-worth
+2. Self-love
+3. Self-acceptance
+4. Self-compassion
+5. Self-care
+6. Self-improvement
+7. Self-respect
+8","happiness, self-esteem, self-worth"
+208,“In times of grief and sorrow I will hold you and rock you and take your grief and make it my own. When you cry I cry and when you hurt I hurt. And together we will try to hold back the floods to tears and despair and make it through the potholed street of life”,grief,"1. Grief and sorrow
+2. Holding and rocking
+3. Taking grief and making it ours
+4. Crying together
+5. Crying and hurting
+6. Trying to hold back the floods","grief, life"
+209,“The desire to reach for the stars is ambitious. The desire to reach hearts is wise.”,"ambition, inspirational, wisdom","1. Ambitious
+2. Wise
+3. Heart-focused
+4. Heart-driven
+5. Heart-led
+6. Heart-led
+7. Heart-led
+8. Heart-led","ambition, heart, inspirational, stars"
+210,"“You yourself, as much as anybody in the entire universe, deserve your love and affection”","inspiration, life, love, self-acceptance, self-esteem, wisdom","1. Love and affection
+2. You
+3. Yourself
+4. As much as anybody in the entire universe
+5. Deserve
+6. Your love and affection
+7. Love and affection
+8. You
+9.",love
+211,"“To the people who look at the stars and wish, Rhys.""Rhys clinked his glass against mine. â€œTo the stars who listenâ€” and the dreams that are answered.”","a-court-of-mist-and-fury, acomaf, feyre, rhysand","1. Dreams
+2. To the stars who listen
+3. To the people who look at the stars and wish
+4. Rhys
+5. To the people who look at the stars and wish
+6. To the stars who","dreams, stars"
+212,"“Once you learn to read, you will be forever free.”",literacy,"Here are some relevant tags for the quote:
+
+1. Literature
+2. Reading
+3. Freedom
+4. Learning
+5. Knowledge
+6. Discovering
+7. Understanding
+8. Understanding the","books, freedom, reading"
+213,“Talk sense to a fool and he calls you foolish.”,"foolishness, rationality, reason, sense, stupidity, understanding","Here are some relevant tags for the quote:
+
+1. Quote
+2. Quotation
+3. Saying
+4. Proverb
+5. Say
+6. Saying
+7. Thought
+8. Thought","humor, wisdom"
+214,"“And when at last you find someone to whom you feel you can pour out your soul, you stop in shock at the words you utterâ€” they are so rusty, so ugly, so meaningless and feeble from being kept in the small cramped dark inside you so long.”","confidences, secrets, sharing-secrets","Tags: vulnerability, confession, emotional honesty, vulnerability, confession, vulnerability, emotional honesty, vulnerability, confession, vulnerability, emotional honesty, vulnerability, confession, vulnerability,",love
+215,"“I'm quite illiterate, but I read a lot. ”",holden,"Tags: ""illiterate"", ""read"", ""a lot"", ""quotes""
+
+1. ""I'm quite illiterate, but I read a lot.""
+2. ""I'm quite illiterate, but","books, reading"
+216,“You speak an infinite deal of nothing.”,"insults, shakespeare","Here are some relevant tags for the quote:
+
+1. Literary
+2. Philosophical
+3. Metaphysical
+4. Epistemological
+5. Ontological
+6. Ontological
+7. Ontological","humor, irony, wisdom"
+217,“Nothing in the world is more dangerous than sincere ignorance and conscientious stupidity.”,ignorance,"1. Sincere Ignorance and Conscientious Stupidity
+2. Ignorance and Conscientiousness
+3. Ignorance and Conscientiousness
+4. Ignorance and Conscientiousness","ignorance, stupidity"
+218,“Even the darkest night will end and the sun will rise.”,"apothegm, optimism","1. Night
+2. Dark
+3. End
+4. Sun
+5. Rise
+6. Even
+7. Darkest
+8. Night
+9. End
+10. Sun
+11. Rise
+1","hope, light, night, sun, winter"
+219,“The good thing about science is that it's true whether or not you believe in it.”,"belief, science, true","1. Science
+2. True
+3. Believe
+4. In
+5. Science
+6. True
+7. Believe
+8. In
+9. Science
+10. True
+11. Believe
+1",science
+220,“To shine your brightest light is to be who you truly are.”,"be-yourself, being-yourself, inspiration, inspirational, inspirational-quotes, inspire, inspiring, life, life-quotes, light, living, optimism, optimistic, positive, positive-affirmation, positive-life, positive-thinking, shine","1. Authenticity
+2. Self-expression
+3. Unapologetic
+4. Confidence
+5. Resilience
+6. Empathy
+7. Compassion
+8. Kindness
+9. Hum","be-yourself, self-expression, self-truth"
+221,"“Every heart sings a song, incomplete, until another heart whispers back. Those who wish to sing always find a song. At the touch of a lover, everyone becomes a poet.”","love, poetry, song","1. Poet
+2. Song
+3. Songwriter
+4. Lover
+5. Heart
+6. Touch
+7. Touch of a lover
+8. Poetry
+9. Songwriter
+10. Lover","love, poetry"
+222,"“Name one hero who was happy.""I considered. Heracles went mad and killed his family; Theseus lost his bride and father; Jason's children and new wife were murdered by his old; Bellerophon killed the Chimera but was crippled by the fall from Pegasus' back.""You can't."" He was sitting up now, leaning forward.""I can't.""""I know. They never let you be famous AND happy."" He lifted an eyebrow. ""I'll tell you a secret.""""Tell me."" I loved it when he was like this.""I'm going to be the first."" He took my palm and held it to his. ""Swear it.""""Why me?""""Because you're the reason. Swear it.""""I swear it,"" I said, lost in the high color of his cheeks, the flame in his eyes.""I swear it,"" he echoed.We sat like that a moment, hands touching. He grinned.""I feel like I could eat the world raw.”","fame, happiness, heroes, love, mythology, oaths","1. ""Hero who was happy""
+2. ""Hero who was happy""
+3. ""Hero who was happy""
+4. ""Hero who was happy""
+5. ""Hero who was happy""","hero, heroes, heroism, heroes-and-heroism, heroism-and-heroism, heroes-of-troy, heroes-of-trojan-war, heroes-of"
+223,“It's been my experience that you can nearly always enjoy things if you make up your mind firmly that you will.”,happiness,"Here are some relevant tags for the quote:
+
+1. ""It's been my experience that you can nearly always enjoy things if you make up your mind firmly that you will.""
+2. ""Firmly""
+3.",inspirational
+224,“Today was good. Today was fun. Tomorrow is another one.”,"humor, rythmic, thoughtful","1. Good
+2. Fun
+3. Another
+4. Tomorrow
+
+Tags: fun, good, tomorrow","fun, good, life, tomorrow"
+225,"“Children must be taught how to think, not what to think.”","children, education, judgement, mentoring, reasoning","1. Thinking
+2. Not teaching
+3. Children
+4. How
+5. To
+6. Think
+7. Not
+8. Be
+9. Teach
+10. Thinking
+
+Tags: children,","children, education, philosophy, thinking"
+226,“What's meant to be will always find a way”,"fate, inspiration, love","1. Always be prepared for the unexpected
+2. Don't let fear hold you back
+3. Seize the opportunities that come your way
+4. Never give up on your dreams
+5. Trust in the process
+6",inspirational
+227,"“He allowed himself to be swayed by his conviction that human beings are not born once and for all on the day their mothers give birth to them, but that life obliges them over and over again to give birth to themselves.”","birth, identity, life, self","Here are some relevant tags for the quote:
+
+1. Life
+2. Conviction
+3. Human beings
+4. Mother
+5. Over and over again
+6. Self
+7. Birth
+8. O","life, philosophy, self-determination"
+228,“One thing you can't hide - is when you're crippled inside.”,"beatles, emotions, hypocrisy, pain, suffering","1. Crippled
+2. Inside
+3. One thing
+4. You
+5. Can't
+6. Hide
+7. Crippled
+8. Inside
+9. One thing
+10.",inspirational
+229,"“We learn from failure, not from success!”","doubt, experience, learning, mistakes, records, wisdom","Here are some relevant tags for the quote:
+
+1. Failure
+2. Learning
+3. Success
+4. Motivation
+5. Inspiration
+6. Personal growth
+7. Self-improvement
+8","failure, learning, success"
+230,"“The fact that we live at the bottom of a deep gravity well, on the surface of a gas covered planet going around a nuclear fireball 90 million miles away and think this to be normal is obviously some indication of how skewed our perspective tends to be.”","humor, perspective, science","Here are some relevant tags for the quote:
+
+1. Science
+2. Astronomy
+3. Cosmology
+4. Space exploration
+5. Planetary science
+6. Planetary geology
+7. Planetary atmos","life, science"
+231,"“If you want to be happy, be.”",inspirational,"1. Happiness
+2. Joy
+3. Contentment
+4. Peace
+5. Gratitude
+6. Positivity
+7. Optimism
+8. Laughter
+9. Kindness
+10.",happiness
+232,"“...and then, I have nature and art and poetry, and if that is not enough, what is enough?”","art, nature, poetry, suicide","1. Nature
+2. Art
+3. Poetry
+4. Enough
+
+Tags: nature, art, poetry, enough","art, nature, poetry"
+233,“I've got nothing to do today but smile.”,"happiness, life","1. Smile
+2. Happy
+3. Positive
+4. Cheerful
+5. Grateful
+6. Thankful
+7. Positivity
+8. Joy
+9. Happiness
+10. Positivity",smile
+234,“There is no greater agony than bearing an untold story inside you.”,"1970, inspirational, stories, writing","1. Untold Story
+2. Told
+3. Telling
+4. Tellingly
+5. Tellingly
+6. Tellingly
+7. Tellingly
+8. Tellingly
+9. T","inspirational, life, life-lessons, life-quotes, life-lesson, life-quotes, life-philosophy, life-saying, life-lessons-in-life, life-"
+235,"“You may not be her first, her last, or her only. She loved before she may love again. But if she loves you now, what else matters? She's not perfectâ€”you aren't either, and the two of you may never be perfect together but if she can make you laugh, cause you to think twice, and admit to being human and making mistakes, hold onto her and give her the most you can. She may not be thinking about you every second of the day, but she will give you a part of her that she knows you can breakâ€”her heart. So don't hurt her, don't change her, don't analyze and don't expect more than she can give. Smile when she makes you happy, let her know when she makes you mad, and miss her when she's not there.”",love,"1. Her first, her last, or her only
+2. She loved before she may love again
+3. But if she loves you now, what else matters?
+4. She's not perfect, you aren't either",love
+236,“The supreme art of war is to subdue the enemy without fighting.”,"diplomacy, strategy, victory, war","1. Quietly
+2. Diplomacy
+3. Negotiation
+4. Peaceful resolution
+5. Non-violent conflict resolution
+6. Mediation
+7. Negotiation
+8. Diplomacy
+9",war
+237,"“After nourishment, shelter and companionship, stories are the thing we need most in the world.”","books, needs, stories, storytelling, writing","1. Nourishment
+2. Shelter
+3. Companionship
+4. Stories
+5. The thing we need most in the world.","inspirational, life, stories"
+238,"“Whenever I feel the need to exercise, I lie down until it goes away.”","exercise, humor, laziness, misattributed-to-hutchins","1. ""Whenever I feel the need to exercise, I lie down until it goes away.""
+2. ""Whenever I feel the need to exercise, I lie down until it goes away.""
+3. ""Whenever I feel the","exercise, lying, need"
+239,"“The things we love destroy us every time, lad. Remember that.”","love, mormont","1. Love
+2. Destroy
+3. Love
+4. Destroy
+5. Love
+6. Destroy
+7. Love
+8. Destroy
+9. Love
+10. Destroy
+11. Love",love
+240,“Sometimes you lose a battle. But mischief always wins the war”,alaska-young,"1. Mischief
+2. Battle
+3. Win
+4. War
+5. Loss
+6. Battle
+7. Mischief
+8. Win
+9. War
+10. Loss
+11.","misattributed-to-john-lennon, misattributed-to-michael-moore, misattributed-to-sarah-palin, misattributed-to-sarah-pal"
+241,"“I can be changed by what happens to me. But I refuse to be reduced by it.(Popular misquote of ""You may not control all the events that happen to you, but you can decide not to be reduced by them."")”","be-yourself, inspirational, misquote, self-determination","1. Resilience
+2. Adaptability
+3. Respect for self and others
+4. Empathy
+5. Compassion
+6. Optimism
+7. Responsibility
+8. Self-",inspirational
+242,"“When he died, all things soft and beautiful and bright would be buried with him.”","death, death-of-a-loved-one, love","Here are some relevant tags for the quote:
+
+1. Death
+2. Beauty
+3. Nature
+4. Funeral
+5. Relationships
+6. Loss
+7. Grief
+8. Comfort","death, life"
+243,"“I would rather walk with a friend in the dark, than alone in the light.”",friendship,"1. ""I would rather walk with a friend in the dark, than alone in the light.""
+2. ""I would rather walk with a friend in the company of strangers, than alone in the company of those who belong to me.""","friendship, light, walking"
+244,“My library is an archive of longings.”,"books, library, longing","Here are some relevant tags for the quote:
+
+1. Archive
+2. Longings
+3. Library
+4. Longing
+5. Archive of longings
+6. Longing archive
+7. Longing library
+8.","books, library, longing"
+245,"“It would seem that Our Lord finds our desires not too strong, but too weak. We are half-hearted creatures, fooling about with drink and sex and ambition when infinite joy is offered us, like an ignorant child who wants to go on making mud pies in a slum because he cannot imagine what is meant by the offer of a holiday at the sea. We are far too easily pleased.”",christianity,"1. ""It would seem that Our Lord finds our desires not too strong, but too weak. We are half-hearted creatures, fooling around with drink and sex and ambition when infinite joy is offered us, like an ignor","desire, happiness, joy, life, love, passion, pleasure, satisfaction, success, wealth"
+246,"“There was another life that I might have had, but I am having this one.”","inspirational, missed-chances","1. Life
+2. Another
+3. Possibilities
+4. Chances
+5. Opportunities
+6. Choices
+7. Decisions
+8. Choice
+9. Alternatives
+10. Altern","life, life-and-death, life-and-death-of-another, life-and-death-of-another-life, life-and-death-of-another-life, life-and-"
+247,"“When I do good, I feel good. When I do bad, I feel bad. That's my religion.”","abraham-lincoln, religion","1. Good
+2. Bad
+3. Feel good
+4. Feel bad
+5. Religion
+6. Good
+7. Bad
+8. Feel good
+9. Feel bad
+10. Religion
+1","bad, good, religion"
+248,“Think of all the beauty still left around you and be happy.”,"anne, beauty, frank, happy","1. Happiness
+2. Joy
+3. Contentment
+4. Gratitude
+5. Peace
+6. Love
+7. Kindness
+8. Humility
+9. Respect
+10. Compassion","beauty, happiness"
+249,"“Sometimes you wake up. Sometimes the fall kills you. And sometimes, when you fall, you fly.”",inspiration,"1. Fall
+2. Fly
+3. Fall
+4. Fly
+5. Fall
+6. Fly
+7. Fall
+8. Fly
+9. Fall
+10. Fly
+11. Fall
+12. Fly","fall, life, love, pain, sadness, strength, survival"
+250,“Dare to live the life you have dreamed for yourself. Go forward and make your dreams come true.”,dreams,"1. Dream Big
+2. Go for it
+3. Take the leap
+4. Follow your heart
+5. Believe in yourself
+6. Take action
+7. Be unapologetically yourself
+8. Seize","dreams, inspirational, life, living, motivational, self-determination, self-discovery, self-dreams, self-expression, self-fulfillment, self-growth, self-"
+251,"“Pursue what catches your heart, not what catches your eyes.”","gratitude, heart, inspiration, inspirational, inspirational-attitude, inspirational-life, inspirational-quotes, inspire, inspiring, life, life-and-living, life-lessons, life-quotes, living, motivation, motivational, optimism, optimistic, positive, positive-affirmation, positive-life, positive-thinking, thoughts","1. Heart
+2. Eyes
+3. Passion
+4. Love
+5. Desire
+6. Soul
+7. Heartfelt
+8. Emotional
+9. Intimate
+10. Soulful",inspirational
